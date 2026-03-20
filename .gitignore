@@ -1,0 +1,19 @@
+# Dataset và Checkpoints (Tuyệt đối không push)
+data/
+output/
+wandb/
+
+# Cache của Python và Pytorch
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# File tạm của Hệ điều hành và IDE
+.vscode/
+.idea/
+*.DS_Store
